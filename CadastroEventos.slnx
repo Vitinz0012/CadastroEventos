@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CadastroEventos.csproj">
+    <Deploy />
+  </Project>
+</Solution>
